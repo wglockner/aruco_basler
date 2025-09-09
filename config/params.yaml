@@ -1,0 +1,11 @@
+aruco_detector:
+  ros__parameters:
+  marker_length_m: 0.05 # meters (set to your printed marker size)
+  dictionary_id: 0 # OpenCV dict enum, e.g., 0->DICT_4X4_50
+  camera_topic: "/camera/image_raw"
+  camera_info_topic: "/camera/camera_info"
+  camera_frame: "basler_optical_frame"
+  base_frame: "camera_link"
+  publish_tf: true
+  publish_markers: true
+  publish_debug_image: true

@@ -1,0 +1,30 @@
+image_width: 1920
+image_height: 1200
+camera_name: basler
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [2492.6278234144606, 0.0, 844.7095309055138, 0.0, 2473.428661778238, 1113.098777214222, 0.0, 0.0, 1.0]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.504947180988061, 0.58371594645264, -0.02780120976586613, 0.007409341865980948, 0.0]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [2328.7705078125, 0.0, 841.2946801341022, 0.0, 0.0, 2370.028076171875, 1115.2575383178191, 0.0, 0.0, 0.0, 1.0, 0.0]
+binning_x: 0
+binning_y: 0
+roi:
+  x_offset: 0
+  y_offset: 0
+  height: 0
+  width: 0
+  do_rectify: false
+
+

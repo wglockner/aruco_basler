@@ -1,0 +1,29 @@
+Panels:
+  - Class: rviz_common/Displays
+  Name: Displays
+  - Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/TF
+    Enabled: true
+    Name: TF
+    - Class: rviz_default_plugins/MarkerArray
+    Enabled: true
+    Name: ArUco Markers
+    Topic: /aruco_detector/markers
+    - Class: rviz_default_plugins/Image
+    Enabled: true
+    Name: Debug Image
+    Image Topic: /aruco_detector/debug_image
+    Normalize Range: true
+    - Class: rviz_default_plugins/PoseArray
+    Enabled: true
+    Name: Poses
+    Topic: /aruco_detector/poses
+Global Options:
+  Fixed Frame: basler_optical_frame
+Tools:
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
